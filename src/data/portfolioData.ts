@@ -244,14 +244,14 @@ export const portfolioData: PortfolioData = {
   ],
   certifications: [
     {
-      title: "[ Cloud Certification — e.g. AWS Cloud Practitioner ]",
-      issuer: "[ ISSUER — e.g. Amazon Web Services ]",
+      title: "Introduction to AI in Azure",
+      issuer: "Microsoft",
       category: "Cloud",
-      issueDate: "[DATE]",
-      credentialId: "[CREDENTIAL ID]",
-      credentialUrl: "#",
-      description: "[Placeholder — Add certification focus areas, cloud services covered, and key competencies validated.]",
-      skills: ["Cloud Computing", "AWS", "Architecture"]
+      issueDate: "March 2026",
+      credentialId: "UA5KJ5S3",
+      credentialUrl: "https://learn.microsoft.com/api/achievements/share/en-us/ManavendraPratapSingh-1790/UA5KJ5S3?sharingId=CD046CAA9E14B134",
+      description: "Completed Microsoft Learn module covering foundational AI concepts and Azure AI capabilities.",
+      skills: ["Microsoft Azure", "Artificial Intelligence", "Cloud"]
     },
     {
       title: "[ Programming Language Certification — e.g. Python / Java / Go ]",
