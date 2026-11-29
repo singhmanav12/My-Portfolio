@@ -244,6 +244,16 @@ export const portfolioData: PortfolioData = {
   ],
   certifications: [
     {
+      title: "Datacom - Introduction to Cloud Job Simulation",
+      issuer: "Forage · Datacom",
+      category: "Cloud",
+      issueDate: "June 2026",
+      credentialId: "Z7BuGMbG7YnEP6B6a",
+      credentialUrl: "https://www.theforage.com/completion-certificates/gCW7Xki5Y3vNpBmnn/qsuRRyXDZ7Dj2QFx4_gCW7Xki5Y3vNpBmnn_69ee26b2b44b6cc33d82c143_1780734050846_completion_certificate.pdf",
+      description: "Completed the Datacom Introduction to Cloud Job Simulation via Forage (Certificate of Completion, June 6, 2026).",
+      skills: ["Cloud Computing", "Datacom", "Cloud Fundamentals"]
+    },
+    {
       title: "Introduction to AI in Azure",
       issuer: "Microsoft",
       category: "Cloud",
