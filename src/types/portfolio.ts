@@ -103,6 +103,7 @@ export interface AchievementItem {
 export interface CertificationItem {
   title: string;
   issuer: string;
+  issuerLogo?: string;
   category: string;
   issueDate: string;
   credentialId?: string;

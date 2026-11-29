@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
-import { Calendar, ExternalLink, Hash, ShieldCheck, X } from 'lucide-react';
+import { Calendar, ExternalLink, Hash, X } from 'lucide-react';
 import type { CertificationItem } from '../../types/portfolio';
+import { IssuerLogo } from './IssuerLogo';
 
 interface CertificationModalProps {
   certification: CertificationItem | null;
@@ -51,8 +52,13 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
 
         {/* Badges */}
         <div className="flex flex-wrap items-center gap-3 pr-10">
-          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00]">
-            <ShieldCheck size={18} />
+          <span className="w-11 h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center">
+            <IssuerLogo
+              issuer={certification.issuer}
+              title={certification.title}
+              logoUrl={certification.issuerLogo}
+              size={22}
+            />
           </span>
           <span className="px-3 py-1 rounded-full bg-[#caff00]/10 border border-[#caff00]/30 text-xs font-mono text-[#caff00]">
             {certification.category}

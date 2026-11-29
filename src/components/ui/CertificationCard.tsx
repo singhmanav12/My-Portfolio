@@ -1,6 +1,7 @@
 import React from 'react';
-import { ArrowRight, ExternalLink, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ExternalLink } from 'lucide-react';
 import type { CertificationItem } from '../../types/portfolio';
+import { IssuerLogo } from './IssuerLogo';
 
 interface CertificationCardProps {
   certification: CertificationItem;
@@ -17,8 +18,13 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
     <div className="glass-card p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col">
       <div className="flex items-center justify-between gap-3 mb-6">
         <div className="flex items-center gap-3">
-          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] group-hover:scale-105 transition-transform">
-            <ShieldCheck size={18} />
+          <span className="w-11 h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center shadow-inner group-hover:scale-105 group-hover:border-white/30 transition-all">
+            <IssuerLogo
+              issuer={certification.issuer}
+              title={certification.title}
+              logoUrl={certification.issuerLogo}
+              size={22}
+            />
           </span>
           <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300">
             {certification.category}
