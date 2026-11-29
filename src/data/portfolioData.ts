@@ -17,6 +17,7 @@ export const portfolioData: PortfolioData = {
       { name: "React", icon: "SiReact" },
       { name: "Git", icon: "SiGit" }
     ],
+    photo: "/images/profile-hero.jpg",
     photoPlaceholder: "[ YOUR PHOTO HERE ]",
     backgroundText: "DEVELOPER"
   },
@@ -130,6 +131,7 @@ export const portfolioData: PortfolioData = {
     detail: {
       headline: "CSE Student, Builder & Cloud Enthusiast.",
       subheadline: "A closer look at my background, engineering focus, and what drives how I build software.",
+      photo: "/images/profile-about.jpg",
       story: [
         "I am a Computer Science Engineering student interested in software development, cloud computing, DevOps and AI. I enjoy turning ideas into working products, experimenting with new technologies, and building projects through hackathons and real-world challenges.",
         "[ Add a second paragraph here sharing how you got started with coding, what keeps you curious, and the kind of engineering problems you enjoy tackling next. ]"

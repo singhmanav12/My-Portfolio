@@ -34,19 +34,32 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
       </div>
 
       {/* Header */}
-      <div className="mb-14 space-y-5">
-        <p className="text-xs font-mono uppercase tracking-[0.25em] text-[#caff00]">
-          About Me
-        </p>
-        <h1 className="text-white text-5xl md:text-6xl font-black uppercase tracking-tighter leading-none">
-          MORE <span className="text-[#caff00]">ABOUT ME</span>
-        </h1>
-        <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
-          {detail.headline}
-        </p>
-        <p className="text-slate-400 max-w-2xl">
-          {detail.subheadline}
-        </p>
+      <div className="mb-14 flex flex-col md:flex-row md:items-center justify-between gap-10">
+        <div className="space-y-5">
+          <p className="text-xs font-mono uppercase tracking-[0.25em] text-[#caff00]">
+            About Me
+          </p>
+          <h1 className="text-white text-5xl md:text-6xl font-black uppercase tracking-tighter leading-none">
+            MORE <span className="text-[#caff00]">ABOUT ME</span>
+          </h1>
+          <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
+            {detail.headline}
+          </p>
+          <p className="text-slate-400 max-w-2xl">
+            {detail.subheadline}
+          </p>
+        </div>
+
+        {detail.photo && (
+          <div className="w-44 sm:w-52 aspect-[4/5] rounded-2xl overflow-hidden border border-white/15 bg-slate-900 shrink-0 shadow-2xl relative">
+            <img
+              src={detail.photo}
+              alt="Manavendra Pratap Singh"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/45 via-transparent to-transparent pointer-events-none" />
+          </div>
+        )}
       </div>
 
       {/* Stats Strip */}

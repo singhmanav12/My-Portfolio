@@ -17,6 +17,7 @@ export interface HeroData {
     secondary: ButtonConfig;
   };
   techChips: TechChip[];
+  photo?: string;
   photoPlaceholder: string;
   backgroundText: string;
 }
@@ -54,6 +55,7 @@ export interface AboutFocusArea {
 export interface AboutDetailData {
   headline: string;
   subheadline: string;
+  photo?: string;
   story: string[];
   education: {
     degree: string;

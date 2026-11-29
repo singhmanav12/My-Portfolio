@@ -53,11 +53,25 @@ export const Hero: React.FC<HeroProps> = ({ hero }) => {
         </div>
 
         <div className="flex-1 w-full flex justify-center lg:justify-end relative">
-          <div className="relative w-full max-w-[22rem] aspect-[3/4] rounded-2xl overflow-hidden border border-white/10 bg-slate-900 flex items-center justify-center group z-10">
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#0ea5e9]/20 to-transparent z-10" />
-            <p className="text-slate-500 font-mono text-sm z-20 group-hover:scale-110 transition-transform">
-              {hero.photoPlaceholder}
-            </p>
+          <div className="relative w-full max-w-[22rem] aspect-[3/4] rounded-2xl overflow-hidden border border-white/15 bg-slate-900 flex items-center justify-center group z-10 shadow-2xl">
+            {hero.photo ? (
+              <>
+                <img
+                  src={hero.photo}
+                  alt="Manavendra Pratap Singh"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/60 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-tr from-[#0ea5e9]/10 to-transparent pointer-events-none" />
+              </>
+            ) : (
+              <>
+                <div className="absolute inset-0 bg-gradient-to-tr from-[#0ea5e9]/20 to-transparent z-10" />
+                <p className="text-slate-500 font-mono text-sm z-20 group-hover:scale-110 transition-transform">
+                  {hero.photoPlaceholder}
+                </p>
+              </>
+            )}
           </div>
 
           {/* Decorative Elements */}
