@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Award, Trophy, X } from 'lucide-react';
 import type { AchievementItem } from '../../types/portfolio';
+import { Reveal } from '../ui/Reveal';
 
 interface AchievementsProps {
   achievements: AchievementItem[];
@@ -28,19 +29,21 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
   return (
     <section id="achievements" className="py-24">
       <div className="max-w-7xl mx-auto px-8">
-        <div className="mb-16">
-          <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
-            ACHIEVEMENTS &amp; <span className="text-[#caff00]">HIGHLIGHTS</span>
-          </h2>
-          <p className="text-slate-400">Awards, hackathons, exhibitions, and milestones.</p>
-        </div>
+        <Reveal>
+          <div className="mb-16">
+            <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
+              ACHIEVEMENTS &amp; <span className="text-[#caff00]">HIGHLIGHTS</span>
+            </h2>
+            <p className="text-slate-400">Awards, hackathons, exhibitions, and milestones.</p>
+          </div>
+        </Reveal>
 
         <div className={`grid ${gridColsClass} gap-6`}>
           {achievements.map((item, idx) => (
-            <div
-              key={idx}
-              className="glass-card p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col"
-            >
+            <Reveal key={idx} delay={idx * 0.06} className="flex">
+              <div
+                className="w-full glass-card p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col"
+              >
               <div className="flex items-center justify-between gap-3 mb-6">
                 <div className="flex items-center gap-3">
                   <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] group-hover:scale-105 transition-transform">
@@ -83,7 +86,8 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
                   </button>
                 )}
               </div>
-            </div>
+              </div>
+            </Reveal>
           ))}
         </div>
       </div>

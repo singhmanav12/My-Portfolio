@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { ArrowRight, Briefcase } from 'lucide-react';
 import type { ExperienceItem } from '../../types/portfolio';
 import { ExperienceModal } from '../ui/ExperienceModal';
+import { Reveal } from '../ui/Reveal';
 
 interface ExperienceProps {
   experience: ExperienceItem[];
@@ -13,46 +14,49 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
   return (
     <section id="experience" className="py-24 bg-slate-900/40 border-y border-white/5">
       <div className="max-w-7xl mx-auto px-8">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
-        <div>
-          <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
-            WORK <span className="text-[#caff00]">EXPERIENCE</span>
-          </h2>
-          <p className="text-slate-400">Internships, freelance work, and technical roles.</p>
-        </div>
+        <Reveal>
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+            <div>
+              <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
+                WORK <span className="text-[#caff00]">EXPERIENCE</span>
+              </h2>
+              <p className="text-slate-400">Internships, freelance work, and technical roles.</p>
+            </div>
 
-        {/* Doodle moved cleanly into header */}
-        <div className="hidden md:block text-[#caff00] font-[Caveat] text-3xl transform rotate-3 relative pr-6">
-          Build &middot; Learn &middot; Share &middot; Grow
-          <svg
-            className="inline-block ml-2 -mt-1"
-            width="28"
-            height="28"
-            viewBox="0 0 50 50"
-            fill="none"
-            stroke="#caff00"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-          >
-            <path d="M10 25 H40 M40 25 L28 14 M40 25 L28 36" />
-          </svg>
-        </div>
-      </div>
+            {/* Doodle moved cleanly into header */}
+            <div className="hidden md:block text-[#caff00] font-[Caveat] text-3xl transform rotate-3 relative pr-6">
+              Build &middot; Learn &middot; Share &middot; Grow
+              <svg
+                className="inline-block ml-2 -mt-1"
+                width="28"
+                height="28"
+                viewBox="0 0 50 50"
+                fill="none"
+                stroke="#caff00"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+              >
+                <path d="M10 25 H40 M40 25 L28 14 M40 25 L28 36" />
+              </svg>
+            </div>
+          </div>
+        </Reveal>
 
-      {/* Left-aligned Vertical Timeline */}
-      <div className="relative pl-8 md:pl-10 space-y-6">
-        <div className="absolute top-2 bottom-2 left-[11px] md:left-[15px] w-px bg-gradient-to-b from-[#caff00]/70 via-white/15 to-transparent" />
+        {/* Left-aligned Vertical Timeline */}
+        <div className="relative pl-8 md:pl-10 space-y-6">
+          <div className="absolute top-2 bottom-2 left-[11px] md:left-[15px] w-px bg-gradient-to-b from-[#caff00]/70 via-white/15 to-transparent" />
 
-        {experience.map((exp, idx) => (
-          <div key={idx} className="relative group">
-            {/* Timeline Dot centered cleanly on the vertical rail */}
-            <div className="absolute -left-[27px] md:-left-[31px] top-7 w-3.5 h-3.5 rounded-full bg-[#0a0a0a] border-2 border-slate-600 group-hover:border-[#caff00] group-hover:shadow-[0_0_12px_#caff00] z-10 transition-all" />
+          {experience.map((exp, idx) => (
+            <Reveal key={idx} delay={idx * 0.06}>
+              <div className="relative group">
+                {/* Timeline Dot centered cleanly on the vertical rail */}
+                <div className="absolute -left-[27px] md:-left-[31px] top-7 w-3.5 h-3.5 rounded-full bg-[#0a0a0a] border-2 border-slate-600 group-hover:border-[#caff00] group-hover:shadow-[0_0_12px_#caff00] z-10 transition-all" />
 
-            <button
-              type="button"
-              onClick={() => setSelectedExperience(exp)}
-              className="w-full text-left glass-card p-6 md:p-8 hover:border-[#caff00]/40 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer block"
-            >
+                <button
+                  type="button"
+                  onClick={() => setSelectedExperience(exp)}
+                  className="w-full text-left glass-card p-6 md:p-8 hover:border-[#caff00]/40 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer block"
+                >
               <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
                 <div className="flex items-center gap-3">
                   <span className="w-9 h-9 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00]">
@@ -94,11 +98,12 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
                 </span>
               </div>
             </button>
-          </div>
-        ))}
-      </div>
+              </div>
+            </Reveal>
+          ))}
+        </div>
 
-      <ExperienceModal
+        <ExperienceModal
         experience={selectedExperience}
         onClose={() => setSelectedExperience(null)}
       />
