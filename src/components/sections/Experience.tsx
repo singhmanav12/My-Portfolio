@@ -11,7 +11,8 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
   const [selectedExperience, setSelectedExperience] = useState<ExperienceItem | null>(null);
 
   return (
-    <section id="experience" className="py-24 max-w-7xl mx-auto px-8">
+    <section id="experience" className="py-24 bg-slate-900/40 border-y border-white/5">
+      <div className="max-w-7xl mx-auto px-8">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
         <div>
           <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
@@ -101,6 +102,7 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
         experience={selectedExperience}
         onClose={() => setSelectedExperience(null)}
       />
+      </div>
     </section>
   );
 };

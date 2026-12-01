@@ -26,7 +26,7 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
     achievements.length <= 2 ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3';
 
   return (
-    <section id="achievements" className="py-24 bg-slate-900/40 border-t border-white/5">
+    <section id="achievements" className="py-24">
       <div className="max-w-7xl mx-auto px-8">
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">

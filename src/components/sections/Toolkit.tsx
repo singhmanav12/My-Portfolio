@@ -8,7 +8,7 @@ interface ToolkitProps {
 
 export const Toolkit: React.FC<ToolkitProps> = ({ toolkit }) => {
   return (
-    <section id="skills" className="py-24 bg-slate-900/40 border-y border-white/5">
+    <section id="skills" className="py-24">
       <div className="max-w-7xl mx-auto px-8">
         <div className="flex flex-col md:flex-row md:items-center gap-8 mb-16">
           <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white">
@@ -23,11 +23,13 @@ export const Toolkit: React.FC<ToolkitProps> = ({ toolkit }) => {
               <h3 className="text-xs font-mono text-slate-400 mb-8 uppercase tracking-widest">{category}</h3>
               <div className="grid grid-cols-3 gap-6">
                 {skills.map((skill, i) => (
-                  <div key={i} className="flex flex-col items-center gap-3">
-                    <div className="w-12 h-12 rounded-full bg-slate-950 flex items-center justify-center border border-white/5 group-hover:border-white/10 transition-colors">
+                  <div key={i} className="flex flex-col items-center gap-3 group/skill">
+                    <div className="w-12 h-12 rounded-full bg-slate-950 flex items-center justify-center border border-white/10 group-hover/skill:border-[#caff00]/50 group-hover/skill:scale-110 transition-all duration-200">
                       <TechIcon name={skill} size={18} />
                     </div>
-                    <span className="text-[10px] text-slate-400 text-center font-mono">{skill}</span>
+                    <span className="text-[10px] text-slate-400 group-hover/skill:text-slate-200 text-center font-mono transition-colors">
+                      {skill}
+                    </span>
                   </div>
                 ))}
               </div>

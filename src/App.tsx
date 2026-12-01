@@ -3,6 +3,7 @@ import { portfolioData } from './data/portfolioData';
 import { InteractiveGrid } from './components/ui/InteractiveGrid';
 import { ContactModal } from './components/ui/ContactModal';
 import { Navbar } from './components/layout/Navbar';
+import { Footer } from './components/layout/Footer';
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
 import { AboutDetail } from './components/sections/AboutDetail';
@@ -144,7 +145,7 @@ export const App: React.FC = () => {
           />
         ) : (
           <>
-            <Hero hero={portfolioData.hero} />
+            <Hero hero={portfolioData.hero} onOpenContact={() => setIsContactOpen(true)} />
             <About
               about={portfolioData.about}
               onMoreAbout={() => handleOpenSubView(ABOUT_ME_HASH, 'about-me')}
@@ -165,7 +166,7 @@ export const App: React.FC = () => {
             />
 
             {/* Bottom Learning & Contact Row */}
-            <section className="py-24 max-w-7xl mx-auto px-8 border-t border-white/5">
+            <section className="py-24 max-w-7xl mx-auto px-8">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
                 <Learning learning={portfolioData.learning} />
                 <Contact
@@ -177,6 +178,8 @@ export const App: React.FC = () => {
           </>
         )}
       </main>
+
+      <Footer onNavigate={handleNavbarNavigate} />
 
       <ContactModal
         isOpen={isContactOpen}

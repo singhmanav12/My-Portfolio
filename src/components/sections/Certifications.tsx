@@ -19,7 +19,8 @@ export const Certifications: React.FC<CertificationsProps> = ({
   const featuredCertifications = certifications.slice(0, FEATURED_CERTIFICATIONS_COUNT);
 
   return (
-    <section id="certifications" className="py-24 max-w-7xl mx-auto px-8 border-t border-white/5">
+    <section id="certifications" className="py-24 bg-slate-900/40 border-y border-white/5">
+      <div className="max-w-7xl mx-auto px-8">
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
         <div>
           <h2 className="text-white text-4xl md:text-5xl font-black uppercase tracking-tighter mb-4">
@@ -52,6 +53,7 @@ export const Certifications: React.FC<CertificationsProps> = ({
         certification={selectedCertification}
         onClose={() => setSelectedCertification(null)}
       />
+      </div>
     </section>
   );
 };

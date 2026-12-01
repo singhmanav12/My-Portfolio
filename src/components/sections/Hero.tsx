@@ -5,9 +5,10 @@ import { TechIcon } from '../ui/TechIcon';
 
 interface HeroProps {
   hero: HeroData;
+  onOpenContact?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ hero }) => {
+export const Hero: React.FC<HeroProps> = ({ hero, onOpenContact }) => {
   return (
     <section className="relative pt-12 pb-32 overflow-hidden">
       {/* Background large decorative text */}
@@ -81,15 +82,24 @@ export const Hero: React.FC<HeroProps> = ({ hero }) => {
             </svg>
           </div>
 
-          <div className="absolute top-1/3 -left-16 text-slate-300 font-[Caveat] text-3xl transform -rotate-6 z-20 leading-tight">
+          <div className="hidden xl:block absolute top-1/3 -left-16 text-slate-300 font-[Caveat] text-3xl transform -rotate-6 z-20 leading-tight pointer-events-none">
             Ideas<br />Build<br />Code<br />Deploy<br />Repeat.
           </div>
 
-          <div className="absolute bottom-12 -right-8 bg-[#caff00] text-black w-40 h-40 rounded-full flex flex-col items-center justify-center font-bold text-center text-[10px] p-4 shadow-2xl z-30 animate-[spin_10s_linear_infinite] hover:animate-none transition-transform hover:scale-110 cursor-pointer">
-            AVAILABLE FOR<br />INTERNSHIPS &amp;<br />FULL-TIME ROLES<br /><br />OPEN TO<br />COLLABORATION<br /><ArrowRight size={14} className="mx-auto mt-1" />
-          </div>
+          <button
+            type="button"
+            onClick={onOpenContact}
+            aria-label="Available for internships and full-time roles — open contact form"
+            className="absolute bottom-6 right-2 sm:bottom-10 sm:-right-6 bg-[#caff00] text-black w-36 h-36 sm:w-40 sm:h-40 rounded-full flex flex-col items-center justify-center font-bold text-center text-[10px] p-4 shadow-2xl z-30 transition-transform hover:scale-105 cursor-pointer group"
+          >
+            <span className="absolute inset-1.5 rounded-full border border-dashed border-black/40 animate-[spin_18s_linear_infinite] pointer-events-none" />
+            <span className="relative z-10 leading-snug">
+              AVAILABLE FOR<br />INTERNSHIPS &amp;<br />FULL-TIME ROLES<br /><br />OPEN TO<br />COLLABORATION
+              <ArrowRight size={14} className="mx-auto mt-1 group-hover:translate-x-0.5 transition-transform" />
+            </span>
+          </button>
 
-          <div className="absolute -bottom-16 right-32 text-slate-300 font-[Caveat] text-2xl transform rotate-12 z-20">
+          <div className="hidden sm:block absolute -bottom-14 right-24 lg:right-32 text-slate-300 font-[Caveat] text-2xl transform rotate-12 z-20 pointer-events-none">
             Currently<br />Learning<br />Kubernetes...
             <svg className="absolute -bottom-6 -left-6" width="40" height="40" viewBox="0 0 50 50" fill="none" stroke="#caff00" strokeWidth="3" strokeLinecap="round">
               <path d="M40 10 Q 20 20 10 40 M10 40 L20 35 M10 40 L15 30" />
