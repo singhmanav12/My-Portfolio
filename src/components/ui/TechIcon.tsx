@@ -1,5 +1,5 @@
 import React from 'react';
-import { Code2, Server } from 'lucide-react';
+import { BrainCircuit, Code2, Database, Plug, Server } from 'lucide-react';
 import { FaAws, FaJava } from 'react-icons/fa';
 import {
   SiPython,
@@ -15,6 +15,12 @@ import {
   SiGithub,
   SiGo,
   SiPostgresql,
+  SiDjango,
+  SiFastapi,
+  SiFlask,
+  SiPytorch,
+  SiNumpy,
+  SiPandas,
 } from 'react-icons/si';
 
 interface TechIconProps {
@@ -29,6 +35,29 @@ export const TechIcon: React.FC<TechIconProps> = ({ name, size = 16, className =
   switch (normalized) {
     case 'python':
       return <SiPython size={size} className={`text-[#3776AB] ${className}`} />;
+    case 'django':
+    case 'django rest framework':
+    case 'drf':
+      return <SiDjango size={size} className={`text-[#44B78B] ${className}`} />;
+    case 'fastapi':
+      return <SiFastapi size={size} className={`text-[#009688] ${className}`} />;
+    case 'flask':
+      return <SiFlask size={size} className={`text-white ${className}`} />;
+    case 'pytorch':
+      return <SiPytorch size={size} className={`text-[#EE4C2C] ${className}`} />;
+    case 'numpy':
+      return <SiNumpy size={size} className={`text-[#4DABCF] ${className}`} />;
+    case 'pandas':
+      return <SiPandas size={size} className={`text-[#E70488] ${className}`} />;
+    case 'llms':
+    case 'llm':
+      return <BrainCircuit size={size} className={`text-[#caff00] ${className}`} />;
+    case 'rag':
+    case 'rag pipelines':
+      return <Database size={size} className={`text-[#0ea5e9] ${className}`} />;
+    case 'mcp':
+    case 'mcp servers':
+      return <Plug size={size} className={`text-[#caff00] ${className}`} />;
     case 'aws':
       return <FaAws size={size} className={`text-[#FF9900] ${className}`} />;
     case 'docker':
