@@ -3,19 +3,19 @@ import type { PortfolioData } from '../types/portfolio';
 export const portfolioData: PortfolioData = {
   hero: {
     name: "MANAVENDRA\nPRATAP SINGH",
-    role: "PYTHON BACKEND DEVELOPER • CLOUD & DEVOPS • ASPIRING AI ENGINEER",
-    description: "I build scalable Python backends, REST APIs, and cloud-ready systems — while exploring LLMs, RAG, and MCP servers to grow into AI engineering.",
+    role: "CLOUD & DEVOPS • PYTHON BACKEND DEVELOPER • EXPLORING AI",
+    description: "I build cloud-native infrastructure and scalable Python backends with AWS, Docker, Kubernetes, and modern APIs — while exploring LLMs, RAG, and MCP servers.",
     buttons: {
       primary: { text: "View My Work", link: "#projects" },
       secondary: { text: "Download Resume", link: "/resume.pdf" }
     },
     techChips: [
       { name: "Python", icon: "SiPython" },
+      { name: "AWS", icon: "SiAmazonwebservices" },
+      { name: "Docker", icon: "SiDocker" },
+      { name: "Kubernetes", icon: "SiKubernetes" },
       { name: "FastAPI", icon: "SiFastapi" },
-      { name: "Django", icon: "SiDjango" },
-      { name: "Flask", icon: "SiFlask" },
-      { name: "PyTorch", icon: "SiPytorch" },
-      { name: "Docker", icon: "SiDocker" }
+      { name: "Django", icon: "SiDjango" }
     ],
     photo: "/images/profile-hero.jpg",
     photoPlaceholder: "[ YOUR PHOTO HERE ]",
@@ -121,7 +121,7 @@ export const portfolioData: PortfolioData = {
     }
   ],
   about: {
-    text: "I am a Computer Science Engineering student and Python backend developer experienced in building APIs and web services with Django, FastAPI, and Flask. I am also familiar with PyTorch, NumPy, and Pandas, and am actively learning LLMs, RAG pipelines, and MCP servers as I move into the AI engineering field.",
+    text: "I am a Computer Science Engineering student focused primarily on Cloud, DevOps, and Python backend development. I build containerized infrastructure and APIs using AWS, Docker, Kubernetes, Django, FastAPI, and Flask — and I'm familiar with PyTorch, NumPy, and Pandas as I explore LLMs, RAG pipelines, and MCP servers to grow into AI engineering.",
     stats: [
       { value: "9", label: "Projects / Experiments", target: "#all-projects" },
       { value: "3+", label: "Hackathons & Technical Events Attended", target: "#achievements" },
@@ -129,11 +129,11 @@ export const portfolioData: PortfolioData = {
     ],
     quote: "I don't just write code. I like building things that actually work.",
     detail: {
-      headline: "Python Backend Developer, Cloud Builder & Aspiring AI Engineer.",
-      subheadline: "A closer look at my background, backend engineering work, and journey into AI systems.",
+      headline: "Cloud & DevOps Builder, Python Backend Developer & Aspiring AI Engineer.",
+      subheadline: "A closer look at my background, DevOps and backend engineering work, and journey into AI systems.",
       photo: "/images/profile-about.jpg",
       story: [
-        "I am a Computer Science Engineering student and Python backend developer focused on building reliable APIs and data-backed services with Django, FastAPI, and Flask. Alongside backend development and cloud/DevOps tooling, I work with PyTorch, NumPy, and Pandas and am actively exploring LLMs, RAG, and MCP servers to break into AI engineering.",
+        "I am a Computer Science Engineering student focused primarily on Cloud, DevOps, and Python backend engineering. From containerization and infrastructure automation with AWS, Docker, Kubernetes, and Terraform to building APIs with Django, FastAPI, and Flask, I enjoy turning ideas into reliable systems — while working with PyTorch, NumPy, and Pandas and diving into LLMs, RAG, and MCP servers.",
         "[ Add a second paragraph here sharing how you got started with coding, what keeps you curious, and the kind of engineering problems you enjoy tackling next. ]"
       ],
       education: {
@@ -144,25 +144,25 @@ export const portfolioData: PortfolioData = {
       },
       focusAreas: [
         {
+          title: "Cloud & DevOps",
+          description: "Designing containerized workflows, orchestration, and cloud infrastructure with AWS, Docker, Kubernetes, Linux, and Terraform."
+        },
+        {
           title: "Python Backend Engineering",
-          description: "Designing scalable REST APIs, authentication, and relational data models with Python, Django, FastAPI, Flask, and PostgreSQL."
+          description: "Building scalable REST APIs, authentication, and relational data models with Python, Django, FastAPI, Flask, and PostgreSQL."
         },
         {
-          title: "AI Engineering & ML Libraries",
-          description: "Using PyTorch, NumPy, and Pandas while diving into LLMs, Retrieval-Augmented Generation (RAG), and MCP servers to build AI-powered systems."
-        },
-        {
-          title: "Cloud, DevOps & Hackathons",
-          description: "Containerizing and deploying services with Docker, Kubernetes, AWS, Linux, and Terraform, and shipping rapid prototypes at events like INNOVIK 6.0."
+          title: "AI Engineering & Data",
+          description: "Working with PyTorch, NumPy, and Pandas while learning LLMs, Retrieval-Augmented Generation (RAG), and MCP servers — alongside shipping prototypes at hackathons like INNOVIK 6.0."
         }
       ],
       beyondCode: "[ Share hobbies, interests outside tech, or personal goals you'd like visitors to know about. ]"
     }
   },
   toolkit: {
+    "Cloud & DevOps": ["AWS", "Docker", "Kubernetes", "Linux", "Terraform"],
     "Python & Backend": ["Python", "Django", "FastAPI", "Flask", "PostgreSQL", "REST APIs", "Java", "Go"],
     "AI & Data": ["PyTorch", "NumPy", "Pandas", "LLMs", "RAG", "MCP Servers"],
-    "Cloud & DevOps": ["AWS", "Docker", "Kubernetes", "Linux", "Terraform"],
     "Frontend & Tools": ["React", "JavaScript", "HTML", "CSS", "Git", "GitHub"]
   },
   experience: [
@@ -297,11 +297,11 @@ export const portfolioData: PortfolioData = {
     }
   ],
   learning: [
-    "RAG Pipelines",
+    "Kubernetes & DevOps",
+    "Cloud Architecture",
+    "RAG Pipelines & LLMs",
     "MCP Servers",
-    "LLMs & AI Agents",
-    "Applied PyTorch",
-    "System Design & Kubernetes"
+    "System Design & PyTorch"
   ],
   contact: {
     heading: "LET'S BUILD\nSOMETHING USEFUL.",
