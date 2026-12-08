@@ -31,28 +31,28 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="certification-modal-title"
     >
       <div
-        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-8 relative space-y-6"
+        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90dvh] overflow-y-auto shadow-2xl p-5 sm:p-8 relative space-y-5 sm:space-y-6"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close credential details"
-          className="absolute top-6 right-6 p-2 rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+          className="absolute top-4 right-4 sm:top-6 sm:right-6 min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
         >
           <X size={18} />
         </button>
 
         {/* Badges */}
-        <div className="flex flex-wrap items-center gap-3 pr-10">
-          <span className="w-11 h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center">
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pr-12">
+          <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center shrink-0">
             <IssuerLogo
               issuer={certification.issuer}
               title={certification.title}
@@ -70,7 +70,7 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
 
         {/* Title & Issuer */}
         <div>
-          <h3 id="certification-modal-title" className="text-2xl md:text-3xl font-black text-white">
+          <h3 id="certification-modal-title" className="text-xl sm:text-2xl md:text-3xl font-black text-white">
             {certification.title}
           </h3>
           <p className="text-base font-medium text-slate-300 mt-1">{certification.issuer}</p>
@@ -103,7 +103,7 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
             <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
               <Hash size={14} className="text-[#caff00]" /> Credential ID
             </span>
-            <span className="text-xs font-mono text-white">{certification.credentialId}</span>
+            <span className="text-xs font-mono text-white break-all">{certification.credentialId}</span>
           </div>
         )}
 

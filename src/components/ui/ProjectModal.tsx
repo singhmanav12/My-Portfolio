@@ -30,29 +30,29 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="project-modal-title"
     >
       <div
-        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
+        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90dvh] overflow-y-auto shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="h-56 bg-slate-950 flex items-center justify-center border-b border-white/10 relative p-6">
+        <div className="h-44 sm:h-56 bg-slate-950 flex items-center justify-center border-b border-white/10 relative p-4 sm:p-6">
           <ProjectThumbnail project={project} />
           <button
             type="button"
             onClick={onClose}
             aria-label="Close project details"
-            className="absolute top-4 right-4 p-2 rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+            className="absolute top-3 right-3 sm:top-4 sm:right-4 min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
           >
             <X size={18} />
           </button>
         </div>
 
-        <div className="p-8 space-y-6">
+        <div className="p-5 sm:p-8 space-y-5 sm:space-y-6">
           <div className="flex items-center justify-between gap-4">
             <span className="px-3 py-1 bg-white/5 rounded-full text-xs font-mono text-slate-300 border border-white/10">
               {project.category}
@@ -60,10 +60,10 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
 
           <div>
-            <h3 id="project-modal-title" className="text-3xl font-black text-white mb-3">
+            <h3 id="project-modal-title" className="text-2xl sm:text-3xl font-black text-white mb-2.5 sm:mb-3">
               {project.name}
             </h3>
-            <p className="text-slate-300 leading-relaxed">{project.description}</p>
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">{project.description}</p>
             {project.status && (
               <p className="text-sm text-slate-400 italic mt-2">{project.status}</p>
             )}

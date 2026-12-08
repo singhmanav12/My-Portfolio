@@ -113,7 +113,7 @@ export const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-slate-50 font-sans selection:bg-[#caff00]/30 overflow-x-hidden">
+    <div className="min-h-screen bg-[#0a0a0a] text-slate-50 font-sans selection:bg-[#caff00]/30 overflow-x-clip">
       {/* Interactive Background Canvas Grid */}
       <InteractiveGrid />
 
@@ -166,8 +166,8 @@ export const App: React.FC = () => {
             />
 
             {/* Bottom Learning & Contact Row */}
-            <section className="py-24 max-w-7xl mx-auto px-8">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <section className="py-14 sm:py-20 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
                 <Learning learning={portfolioData.learning} />
                 <Contact
                   contact={portfolioData.contact}

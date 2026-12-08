@@ -12,15 +12,15 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
   const [selectedExperience, setSelectedExperience] = useState<ExperienceItem | null>(null);
 
   return (
-    <section id="experience" className="py-24 bg-slate-900/40 border-y border-white/5">
-      <div className="max-w-7xl mx-auto px-8">
+    <section id="experience" className="py-14 sm:py-20 md:py-24 bg-slate-900/40 border-y border-white/5">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 sm:gap-8 mb-10 sm:mb-16">
             <div>
-              <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-3 sm:mb-4">
                 WORK <span className="text-[#caff00]">EXPERIENCE</span>
               </h2>
-              <p className="text-slate-400">Internships, freelance work, and technical roles.</p>
+              <p className="text-sm sm:text-base text-slate-400">Internships, freelance work, and technical roles.</p>
             </div>
 
             {/* Doodle moved cleanly into header */}
@@ -43,23 +43,23 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
         </Reveal>
 
         {/* Left-aligned Vertical Timeline */}
-        <div className="relative pl-8 md:pl-10 space-y-6">
-          <div className="absolute top-2 bottom-2 left-[11px] md:left-[15px] w-px bg-gradient-to-b from-[#caff00]/70 via-white/15 to-transparent" />
+        <div className="relative pl-6 sm:pl-8 md:pl-10 space-y-5 sm:space-y-6">
+          <div className="absolute top-2 bottom-2 left-[7px] sm:left-[11px] md:left-[15px] w-px bg-gradient-to-b from-[#caff00]/70 via-white/15 to-transparent" />
 
           {experience.map((exp, idx) => (
             <Reveal key={idx} delay={idx * 0.06}>
               <div className="relative group">
                 {/* Timeline Dot centered cleanly on the vertical rail */}
-                <div className="absolute -left-[27px] md:-left-[31px] top-7 w-3.5 h-3.5 rounded-full bg-[#0a0a0a] border-2 border-slate-600 group-hover:border-[#caff00] group-hover:shadow-[0_0_12px_#caff00] z-10 transition-all" />
+                <div className="absolute -left-[23px] sm:-left-[27px] md:-left-[31px] top-6 sm:top-7 w-3.5 h-3.5 rounded-full bg-[#0a0a0a] border-2 border-slate-600 group-hover:border-[#caff00] group-hover:shadow-[0_0_12px_#caff00] z-10 transition-all" />
 
                 <button
                   type="button"
                   onClick={() => setSelectedExperience(exp)}
-                  className="w-full text-left glass-card p-6 md:p-8 hover:border-[#caff00]/40 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer block"
+                  className="w-full text-left glass-card p-5 sm:p-6 md:p-8 hover:border-[#caff00]/40 hover:-translate-y-0.5 transition-all duration-300 cursor-pointer block"
                 >
-              <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                <div className="flex items-center gap-3">
-                  <span className="w-9 h-9 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00]">
+              <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 mb-4">
+                <div className="flex items-center gap-2.5 sm:gap-3">
+                  <span className="w-9 h-9 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] shrink-0">
                     <Briefcase size={16} />
                   </span>
                   {exp.type && (
@@ -73,7 +73,7 @@ export const Experience: React.FC<ExperienceProps> = ({ experience }) => {
                 </span>
               </div>
 
-              <h3 className="text-xl md:text-2xl font-bold text-white group-hover:text-[#caff00] transition-colors">
+              <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white group-hover:text-[#caff00] transition-colors">
                 {exp.title}
               </h3>
               <p className="text-sm font-medium text-slate-300 mt-1 mb-3">

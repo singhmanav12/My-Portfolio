@@ -15,10 +15,10 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
   const hasVerifyUrl = Boolean(certification.credentialUrl && certification.credentialUrl !== '#');
 
   return (
-    <div className="glass-card p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col">
-      <div className="flex items-center justify-between gap-3 mb-6">
-        <div className="flex items-center gap-3">
-          <span className="w-11 h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center shadow-inner group-hover:scale-105 group-hover:border-white/30 transition-all">
+    <div className="glass-card p-5 sm:p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col w-full">
+      <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 mb-5 sm:mb-6">
+        <div className="flex items-center gap-2.5 sm:gap-3">
+          <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-950 border border-white/15 flex items-center justify-center shadow-inner group-hover:scale-105 group-hover:border-white/30 transition-all shrink-0">
             <IssuerLogo
               issuer={certification.issuer}
               title={certification.title}
@@ -31,7 +31,7 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
           </span>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2">
           <span className="text-xs font-mono text-slate-400">{certification.issueDate}</span>
           {hasVerifyUrl ? (
             <a
@@ -40,7 +40,7 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
               rel="noopener noreferrer"
               aria-label={`Verify ${certification.title}`}
               title="Verify Credential"
-              className="text-slate-400 hover:text-[#caff00] transition-colors"
+              className="p-2 text-slate-400 hover:text-[#caff00] transition-colors"
             >
               <ExternalLink size={18} />
             </a>
@@ -49,7 +49,7 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
               type="button"
               onClick={() => onSelect(certification)}
               aria-label={`Inspect ${certification.title}`}
-              className="text-slate-400 hover:text-white transition-colors cursor-pointer"
+              className="p-2 text-slate-400 hover:text-white transition-colors cursor-pointer"
             >
               <ExternalLink size={18} />
             </button>
@@ -57,7 +57,7 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
         </div>
       </div>
 
-      <h3 className="text-xl md:text-2xl font-bold text-white mb-1 group-hover:text-[#caff00] transition-colors">
+      <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-1 group-hover:text-[#caff00] transition-colors">
         {certification.title}
       </h3>
       <p className="text-sm font-medium text-slate-300 mb-3">{certification.issuer}</p>
@@ -66,13 +66,13 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
       </p>
 
       {certification.credentialId && (
-        <p className="text-xs font-mono text-slate-500 mb-5">
+        <p className="text-xs font-mono text-slate-500 mb-5 break-all">
           Credential ID: <span className="text-slate-300">{certification.credentialId}</span>
         </p>
       )}
 
       {certification.skills && certification.skills.length > 0 && (
-        <div className="flex flex-wrap gap-2 mb-6 mt-auto pt-4 border-t border-white/5">
+        <div className="flex flex-wrap gap-2 mb-5 sm:mb-6 mt-auto pt-4 border-t border-white/5">
           {certification.skills.map((skill, idx) => (
             <span
               key={idx}
@@ -84,11 +84,11 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
         </div>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
+      <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 pt-1">
         <button
           type="button"
           onClick={() => onSelect(certification)}
-          className="inline-flex items-center gap-2 text-[#caff00] text-sm font-bold hover:gap-3 transition-all cursor-pointer"
+          className="inline-flex items-center gap-2 text-[#caff00] text-sm font-bold hover:gap-3 transition-all cursor-pointer py-1.5"
         >
           View Credential <ArrowRight size={16} />
         </button>
@@ -98,7 +98,7 @@ export const CertificationCard: React.FC<CertificationCardProps> = ({
             href={certification.credentialUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-300 hover:text-[#caff00] transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-300 hover:text-[#caff00] transition-colors py-1.5"
           >
             Verify Credential <ExternalLink size={13} />
           </a>

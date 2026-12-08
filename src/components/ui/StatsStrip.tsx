@@ -14,12 +14,12 @@ export const StatsStrip: React.FC<StatsStripProps> = ({
   className = '',
 }) => {
   return (
-    <div className={`grid grid-cols-1 md:grid-cols-3 gap-8 py-8 border-y border-white/10 ${className}`}>
+    <div className={`grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-8 py-6 sm:py-8 border-y border-white/10 ${className}`}>
       {stats.map((stat, idx) => {
         const isClickable = Boolean(stat.target && onStatClick);
         const content = (
           <>
-            <div className="flex items-baseline gap-2 mb-2">
+            <div className="flex items-baseline gap-2 mb-1.5 sm:mb-2">
               <span
                 className={`text-3xl md:text-4xl lg:text-5xl font-black text-white tracking-tighter break-words ${
                   isClickable ? 'group-hover:text-[#caff00] transition-colors' : ''
@@ -35,7 +35,7 @@ export const StatsStrip: React.FC<StatsStripProps> = ({
               )}
             </div>
             <span
-              className={`text-sm text-slate-400 max-w-[200px] leading-snug ${
+              className={`text-sm text-slate-400 md:max-w-[200px] leading-snug ${
                 isClickable ? 'group-hover:text-slate-200 transition-colors' : ''
               }`}
             >
@@ -45,7 +45,10 @@ export const StatsStrip: React.FC<StatsStripProps> = ({
         );
 
         return (
-          <div key={idx} className="border-l border-white/10 pl-6 first:border-0 first:pl-0">
+          <div
+            key={idx}
+            className="border-t border-white/10 pt-5 first:border-t-0 first:pt-0 md:border-t-0 md:pt-0 md:border-l md:pl-6 md:first:border-l-0 md:first:pl-0"
+          >
             {isClickable ? (
               <button
                 type="button"

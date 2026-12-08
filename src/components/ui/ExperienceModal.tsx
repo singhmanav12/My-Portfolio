@@ -27,28 +27,28 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="experience-modal-title"
     >
       <div
-        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-8 relative space-y-6"
+        className="glass-card bg-[#111111] border border-white/15 max-w-2xl w-full max-h-[90dvh] overflow-y-auto shadow-2xl p-5 sm:p-8 relative space-y-5 sm:space-y-6"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close role details"
-          className="absolute top-6 right-6 p-2 rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+          className="absolute top-4 right-4 sm:top-6 sm:right-6 min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
         >
           <X size={18} />
         </button>
 
         {/* Header Badges */}
-        <div className="flex flex-wrap items-center gap-3 pr-10">
-          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00]">
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pr-12">
+          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] shrink-0">
             <Briefcase size={18} />
           </span>
           {experience.type && (
@@ -63,7 +63,7 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
 
         {/* Title & Org */}
         <div>
-          <h3 id="experience-modal-title" className="text-3xl font-black text-white">
+          <h3 id="experience-modal-title" className="text-2xl sm:text-3xl font-black text-white">
             {experience.title}
           </h3>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-300 mt-2">

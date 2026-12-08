@@ -107,14 +107,14 @@ export const ContactModal: React.FC<ContactModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-3 sm:p-4"
       onClick={handleClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="contact-modal-title"
     >
       <div
-        className="glass-card bg-[#111111] border border-white/15 max-w-lg w-full overflow-hidden shadow-2xl p-8 relative"
+        className="glass-card bg-[#111111] border border-white/15 max-w-lg w-full max-h-[90dvh] overflow-y-auto shadow-2xl p-5 sm:p-8 relative"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -122,16 +122,16 @@ export const ContactModal: React.FC<ContactModalProps> = ({
           onClick={handleClose}
           disabled={status === 'submitting'}
           aria-label="Close contact dialog"
-          className="absolute top-5 right-5 p-2 rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer disabled:opacity-50"
+          className="absolute top-4 right-4 sm:top-5 sm:right-5 min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full bg-black/60 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer disabled:opacity-50"
         >
           <X size={18} />
         </button>
 
-        <div className="mb-6 pr-10">
+        <div className="mb-5 sm:mb-6 pr-12">
           <p className="text-xs font-mono uppercase tracking-widest text-[#caff00] mb-2">
             Direct Message
           </p>
-          <h3 id="contact-modal-title" className="text-3xl font-black uppercase tracking-tight text-white">
+          <h3 id="contact-modal-title" className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">
             Let's Talk
           </h3>
           <p className="text-sm text-slate-400 mt-2">
@@ -198,7 +198,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your name"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
               />
             </div>
 
@@ -215,7 +215,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
               />
             </div>
 
@@ -232,11 +232,11 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Tell me about your project, idea, or opportunity..."
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-sm focus:outline-none focus:border-[#caff00] transition-colors resize-none disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors resize-none disabled:opacity-60"
               />
             </div>
 
-            <div className="pt-2 flex items-center justify-end gap-3">
+            <div className="pt-2 flex flex-wrap items-center justify-end gap-3">
               <button
                 type="button"
                 onClick={handleClose}
