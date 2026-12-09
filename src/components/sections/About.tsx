@@ -28,7 +28,7 @@ export const About: React.FC<AboutProps> = ({ about, onMoreAbout, onStatClick })
                 height="32"
                 viewBox="0 0 50 50"
                 fill="none"
-                stroke="#caff00"
+                stroke="#0ea5e9"
                 strokeWidth="2"
                 strokeLinecap="round"
               >
@@ -44,8 +44,8 @@ export const About: React.FC<AboutProps> = ({ about, onMoreAbout, onStatClick })
 
             <StatsStrip stats={about.stats} onStatClick={onStatClick} />
 
-            <div className="glass-card p-6 sm:p-8 border-l-4 border-l-[#caff00] relative">
-              <span className="text-[#caff00] text-4xl sm:text-6xl absolute -top-3 left-2 sm:-top-4 sm:-left-6 font-serif select-none">"</span>
+            <div className="glass-card p-6 sm:p-8 border-l-4 border-l-[#0ea5e9] relative">
+              <span className="text-[#0ea5e9] text-4xl sm:text-6xl absolute -top-3 left-2 sm:-top-4 sm:-left-6 font-serif select-none">"</span>
               <p className="text-xl sm:text-2xl text-white font-serif italic relative z-10 pl-3 sm:pl-4">
                 {about.quote}
               </p>

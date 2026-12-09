@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 
 // Using the portfolio's specific brand colors for a cohesive, professional look
-const COLORS = ['#caff00', '#0ea5e9']; // Neon Lime, Sky Blue
+const COLORS = ['#0ea5e9', '#38bdf8']; // Sky Blue, Light Sky Blue
 
 export const InteractiveGrid = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -192,7 +192,7 @@ export const InteractiveGrid = () => {
 
       {/* Decorative glows placed over the grid */}
       <div className="absolute top-[-10%] left-[-10%] w-[40vw] h-[40vw] bg-blue-500/20 blur-[100px] opacity-40 rounded-full z-10 pointer-events-none" />
-      <div className="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] bg-[#caff00]/20 blur-[100px] opacity-20 rounded-full z-10 pointer-events-none" />
+      <div className="absolute bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] bg-[#0ea5e9]/20 blur-[100px] opacity-20 rounded-full z-10 pointer-events-none" />
     </div>
   );
 };

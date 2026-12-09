@@ -11,7 +11,7 @@ export const Contact: React.FC<ContactProps> = ({ contact, onOpenContact }) => {
   return (
     <div id="contact" className="relative group">
       <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-4 sm:mb-6">
-        LET'S BUILD<br /><span className="text-[#caff00]">SOMETHING USEFUL.</span>
+        LET'S BUILD<br /><span className="text-[#0ea5e9]">SOMETHING USEFUL.</span>
       </h2>
       <p className="text-sm sm:text-base text-slate-400 mb-8 sm:mb-10 max-w-sm whitespace-pre-line">
         {contact.subheading}
@@ -58,7 +58,7 @@ export const Contact: React.FC<ContactProps> = ({ contact, onOpenContact }) => {
           <a
             href={`mailto:${contact.email}`}
             aria-label="Send Email"
-            className="p-2 -m-1 text-slate-400 hover:text-[#caff00] transition-colors"
+            className="p-2 -m-1 text-slate-400 hover:text-[#0ea5e9] transition-colors"
           >
             <Mail size={26} />
           </a>

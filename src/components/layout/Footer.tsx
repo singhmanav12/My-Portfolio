@@ -46,7 +46,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <button
             type="button"
             onClick={handleBackToTop}
-            className="inline-flex items-center gap-1.5 text-xs font-mono text-[#caff00] hover:underline cursor-pointer py-1.5"
+            className="inline-flex items-center gap-1.5 text-xs font-mono text-[#0ea5e9] hover:underline cursor-pointer py-1.5"
           >
             Back to Top <ArrowUp size={13} />
           </button>

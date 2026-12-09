@@ -128,7 +128,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
         </button>
 
         <div className="mb-5 sm:mb-6 pr-12">
-          <p className="text-xs font-mono uppercase tracking-widest text-[#caff00] mb-2">
+          <p className="text-xs font-mono uppercase tracking-widest text-[#0ea5e9] mb-2">
             Direct Message
           </p>
           <h3 id="contact-modal-title" className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">
@@ -141,8 +141,8 @@ export const ContactModal: React.FC<ContactModalProps> = ({
 
         {status === 'success' ? (
           <div className="space-y-6 py-4">
-            <div className="flex items-start gap-3 p-4 rounded-xl bg-[#caff00]/10 border border-[#caff00]/30 text-slate-200">
-              <CheckCircle2 size={22} className="text-[#caff00] shrink-0 mt-0.5" />
+            <div className="flex items-start gap-3 p-4 rounded-xl bg-[#0ea5e9]/10 border border-[#0ea5e9]/30 text-slate-200">
+              <CheckCircle2 size={22} className="text-[#0ea5e9] shrink-0 mt-0.5" />
               <div className="text-sm space-y-1">
                 <p className="font-bold text-white">Message sent!</p>
                 <p className="text-slate-300">
@@ -177,7 +177,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                   <p>{errorMessage}</p>
                   <a
                     href={`mailto:${fallbackEmail}?subject=${mailtoSubject}&body=${mailtoBody}`}
-                    className="inline-flex items-center gap-1.5 text-[#caff00] hover:underline font-medium"
+                    className="inline-flex items-center gap-1.5 text-[#0ea5e9] hover:underline font-medium"
                   >
                     <Mail size={14} /> Send via Email App instead
                   </a>
@@ -198,7 +198,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your name"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#0ea5e9] transition-colors disabled:opacity-60"
               />
             </div>
 
@@ -215,7 +215,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#0ea5e9] transition-colors disabled:opacity-60"
               />
             </div>
 
@@ -232,7 +232,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Tell me about your project, idea, or opportunity..."
-                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#caff00] transition-colors resize-none disabled:opacity-60"
+                className="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-white/10 text-white placeholder:text-slate-600 text-base sm:text-sm focus:outline-none focus:border-[#0ea5e9] transition-colors resize-none disabled:opacity-60"
               />
             </div>
 

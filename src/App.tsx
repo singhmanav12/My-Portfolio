@@ -113,7 +113,7 @@ export const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-slate-50 font-sans selection:bg-[#caff00]/30 overflow-x-clip">
+    <div className="min-h-screen bg-[#0a0a0a] text-slate-50 font-sans selection:bg-[#0ea5e9]/30 overflow-x-clip">
       {/* Interactive Background Canvas Grid */}
       <InteractiveGrid />
 

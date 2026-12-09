@@ -51,13 +51,13 @@ export const TechIcon: React.FC<TechIconProps> = ({ name, size = 16, className =
       return <SiPandas size={size} className={`text-[#E70488] ${className}`} />;
     case 'llms':
     case 'llm':
-      return <BrainCircuit size={size} className={`text-[#caff00] ${className}`} />;
+      return <BrainCircuit size={size} className={`text-[#0ea5e9] ${className}`} />;
     case 'rag':
     case 'rag pipelines':
       return <Database size={size} className={`text-[#0ea5e9] ${className}`} />;
     case 'mcp':
     case 'mcp servers':
-      return <Plug size={size} className={`text-[#caff00] ${className}`} />;
+      return <Plug size={size} className={`text-[#38bdf8] ${className}`} />;
     case 'aws':
       return <FaAws size={size} className={`text-[#FF9900] ${className}`} />;
     case 'docker':

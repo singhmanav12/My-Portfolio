@@ -4,8 +4,8 @@
   --color-slate-950: #0a0a0a;
   --color-slate-900: #121212;
   --color-slate-800: #1a1a1a;
-  --color-accent-lime: #caff00;
   --color-accent-blue: #0ea5e9;
+  --color-accent-blue-light: #38bdf8;
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-display: 'Outfit', system-ui, sans-serif;
   --font-hand: 'Caveat', cursive;
@@ -56,7 +56,7 @@
   }
   
   .btn-primary {
-    @apply px-5 py-2.5 sm:px-6 sm:py-3 min-h-[44px] bg-[#caff00] text-black font-bold rounded-full hover:bg-[#dfff33] transition-colors inline-flex items-center justify-center gap-2;
+    @apply px-5 py-2.5 sm:px-6 sm:py-3 min-h-[44px] bg-[#0ea5e9] text-black font-bold rounded-full hover:bg-[#38bdf8] transition-colors inline-flex items-center justify-center gap-2;
   }
   
   .btn-secondary {
@@ -76,7 +76,7 @@
     background: radial-gradient(circle, rgba(14,165,233,0.15) 0%, rgba(14,165,233,0) 70%);
   }
   
-  .brush-lime {
-    background: radial-gradient(circle, rgba(202,255,0,0.1) 0%, rgba(202,255,0,0) 70%);
+  .brush-sky {
+    background: radial-gradient(circle, rgba(56,189,248,0.12) 0%, rgba(56,189,248,0) 70%);
   }
 }

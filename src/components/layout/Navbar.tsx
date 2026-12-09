@@ -73,7 +73,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, onOpenContact }) => 
         <a
           href="#"
           onClick={(e) => handleClick(e, '#')}
-          className="text-2xl sm:text-3xl font-black tracking-tighter text-white hover:text-[#caff00] transition-colors shrink-0"
+          className="text-2xl sm:text-3xl font-black tracking-tighter text-white hover:text-[#0ea5e9] transition-colors shrink-0"
         >
           MPS
         </a>
@@ -93,7 +93,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, onOpenContact }) => 
               >
                 {item.label}
                 {isActive && (
-                  <span className="absolute left-0 right-0 -bottom-0.5 h-0.5 rounded-full bg-[#caff00]" />
+                  <span className="absolute left-0 right-0 -bottom-0.5 h-0.5 rounded-full bg-[#0ea5e9]" />
                 )}
               </a>
             );
@@ -104,7 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, onOpenContact }) => 
         <button
           type="button"
           onClick={handleOpenContact}
-          className="hidden lg:inline-flex px-5 py-2 bg-[#caff00] text-black font-bold rounded-full text-sm hover:bg-[#dfff33] transition-colors items-center gap-2 cursor-pointer whitespace-nowrap shrink-0"
+          className="hidden lg:inline-flex px-5 py-2 bg-[#0ea5e9] text-black font-bold rounded-full text-sm hover:bg-[#38bdf8] transition-colors items-center gap-2 cursor-pointer whitespace-nowrap shrink-0"
         >
           Let's Talk <ArrowRight size={16} />
         </button>
@@ -141,7 +141,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, onOpenContact }) => 
                   onClick={(e) => handleClick(e, item.hash)}
                   className={`min-h-[44px] flex items-center px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                     isActive
-                      ? 'text-[#caff00] bg-[#caff00]/10'
+                      ? 'text-[#0ea5e9] bg-[#0ea5e9]/10'
                       : 'text-slate-300 hover:text-white hover:bg-white/5'
                   }`}
                 >

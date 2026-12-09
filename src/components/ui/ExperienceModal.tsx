@@ -48,11 +48,11 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
 
         {/* Header Badges */}
         <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pr-12">
-          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] shrink-0">
+          <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#0ea5e9] shrink-0">
             <Briefcase size={18} />
           </span>
           {experience.type && (
-            <span className="px-3 py-1 rounded-full bg-[#caff00]/10 border border-[#caff00]/30 text-xs font-mono text-[#caff00]">
+            <span className="px-3 py-1 rounded-full bg-[#0ea5e9]/10 border border-[#0ea5e9]/30 text-xs font-mono text-[#0ea5e9]">
               {experience.type}
             </span>
           )}
@@ -70,7 +70,7 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
             <span className="font-semibold text-white">{experience.company}</span>
             {experience.location && (
               <span className="inline-flex items-center gap-1 text-slate-400">
-                <MapPin size={14} className="text-[#caff00]" /> {experience.location}
+                <MapPin size={14} className="text-[#0ea5e9]" /> {experience.location}
               </span>
             )}
           </div>
@@ -91,7 +91,7 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
             <ul className="space-y-2.5">
               {experience.responsibilities.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-3 text-sm text-slate-300 leading-relaxed">
-                  <CheckCircle2 size={16} className="text-[#caff00] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#0ea5e9] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -102,7 +102,7 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
         {/* Highlights / Impact */}
         {experience.highlights && experience.highlights.length > 0 && (
           <div className="p-4 rounded-xl bg-slate-950/80 border border-white/10 space-y-2.5">
-            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#caff00]">
+            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#0ea5e9]">
               <Sparkles size={14} /> Key Highlights &amp; Impact
             </div>
             <ul className="space-y-2">
@@ -119,7 +119,7 @@ export const ExperienceModal: React.FC<ExperienceModalProps> = ({ experience, on
         {experience.certificateImage && (
           <div>
             <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-slate-500 mb-3">
-              <Award size={14} className="text-[#caff00]" /> Certificate of Achievement
+              <Award size={14} className="text-[#0ea5e9]" /> Certificate of Achievement
             </div>
             <div className="rounded-xl overflow-hidden border border-white/10 bg-white">
               <img

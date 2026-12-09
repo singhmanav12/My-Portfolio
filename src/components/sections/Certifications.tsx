@@ -26,7 +26,7 @@ export const Certifications: React.FC<CertificationsProps> = ({
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-16 gap-5 sm:gap-6">
             <div>
               <h2 className="text-white text-[1.85rem] min-[375px]:text-4xl md:text-5xl font-black uppercase tracking-tighter mb-3 sm:mb-4">
-                LICENSES &amp; <span className="text-[#caff00]">CERTIFICATIONS</span>
+                LICENSES &amp; <span className="text-[#0ea5e9]">CERTIFICATIONS</span>
               </h2>
               <p className="text-sm sm:text-base text-slate-400 max-w-md">
                 Verified credentials across cloud platforms, programming languages, and core engineering.
@@ -35,7 +35,7 @@ export const Certifications: React.FC<CertificationsProps> = ({
             <button
               type="button"
               onClick={onViewAll}
-              className="inline-flex items-center gap-2 text-sm sm:text-base text-white hover:text-[#caff00] font-medium transition-colors cursor-pointer py-1.5 self-start md:self-auto"
+              className="inline-flex items-center gap-2 text-sm sm:text-base text-white hover:text-[#0ea5e9] font-medium transition-colors cursor-pointer py-1.5 self-start md:self-auto"
             >
               View All Certifications ({certifications.length}) <ArrowRight size={16} />
             </button>

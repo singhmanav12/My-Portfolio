@@ -32,7 +32,7 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
         <Reveal>
           <div className="mb-10 sm:mb-16">
             <h2 className="text-3xl min-[375px]:text-4xl md:text-5xl font-black uppercase tracking-tighter text-white mb-3 sm:mb-4">
-              ACHIEVEMENTS &amp; <span className="text-[#caff00]">HIGHLIGHTS</span>
+              ACHIEVEMENTS &amp; <span className="text-[#0ea5e9]">HIGHLIGHTS</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-400">Awards, hackathons, exhibitions, and milestones.</p>
           </div>
@@ -42,11 +42,11 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
           {achievements.map((item, idx) => (
             <Reveal key={idx} delay={idx * 0.06} className="flex">
               <div
-                className="w-full glass-card p-5 sm:p-8 group hover:border-[#caff00]/40 transition-all duration-300 flex flex-col"
+                className="w-full glass-card p-5 sm:p-8 group hover:border-[#0ea5e9]/40 transition-all duration-300 flex flex-col"
               >
               <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 mb-5 sm:mb-6">
                 <div className="flex items-center gap-2.5 sm:gap-3">
-                  <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#caff00] group-hover:scale-105 transition-transform shrink-0">
+                  <span className="w-10 h-10 rounded-xl bg-slate-950 border border-white/10 flex items-center justify-center text-[#0ea5e9] group-hover:scale-105 transition-transform shrink-0">
                     <Trophy size={18} />
                   </span>
                   <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-slate-300">
@@ -56,7 +56,7 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
                 <span className="text-xs font-mono text-slate-400">{item.year}</span>
               </div>
 
-              <h3 className="text-xl sm:text-2xl font-bold text-white mb-1 group-hover:text-[#caff00] transition-colors">
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-1 group-hover:text-[#0ea5e9] transition-colors">
                 {item.title}
               </h3>
               <p className="text-sm font-medium text-slate-300 mb-3">{item.subtitle}</p>
@@ -80,7 +80,7 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
                   <button
                     type="button"
                     onClick={() => setSelectedCertificate(item)}
-                    className="inline-flex items-center gap-2 text-xs font-mono text-[#caff00] hover:underline cursor-pointer py-1.5"
+                    className="inline-flex items-center gap-2 text-xs font-mono text-[#0ea5e9] hover:underline cursor-pointer py-1.5"
                   >
                     <Award size={15} /> View Certificate
                   </button>
@@ -107,7 +107,7 @@ export const Achievements: React.FC<AchievementsProps> = ({ achievements }) => {
           >
             <div className="flex items-start justify-between gap-4 mb-4">
               <div>
-                <p className="text-xs font-mono uppercase tracking-widest text-[#caff00]">
+                <p className="text-xs font-mono uppercase tracking-widest text-[#0ea5e9]">
                   {selectedCertificate.subtitle}
                 </p>
                 <h3 id="certificate-modal-title" className="text-xl sm:text-2xl font-black text-white mt-1">

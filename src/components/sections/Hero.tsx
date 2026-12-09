@@ -14,7 +14,7 @@ export const Hero: React.FC<HeroProps> = ({ hero, onOpenContact }) => {
     <section className="relative pt-8 pb-16 sm:pt-12 sm:pb-24 md:pb-32 overflow-hidden">
       {/* Subtle ambient glow behind hero layout */}
       <div className="absolute -top-24 -left-24 w-72 sm:w-96 h-72 sm:h-96 rounded-full brush-blue pointer-events-none blur-3xl opacity-70" />
-      <div className="absolute top-1/3 right-0 w-72 sm:w-96 h-72 sm:h-96 rounded-full brush-lime pointer-events-none blur-3xl opacity-60" />
+      <div className="absolute top-1/3 right-0 w-72 sm:w-96 h-72 sm:h-96 rounded-full brush-sky pointer-events-none blur-3xl opacity-60" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center gap-10 sm:gap-12 lg:gap-14">
         <motion.div
@@ -24,7 +24,7 @@ export const Hero: React.FC<HeroProps> = ({ hero, onOpenContact }) => {
           className="flex-1 w-full space-y-5 sm:space-y-6"
         >
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10">
-            <span className="w-2 h-2 rounded-full bg-[#caff00] animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#0ea5e9] animate-pulse" />
             <span className="text-slate-300 uppercase tracking-[0.2em] text-[11px] font-semibold">
               Hello, I'm
             </span>
@@ -58,7 +58,7 @@ export const Hero: React.FC<HeroProps> = ({ hero, onOpenContact }) => {
             {hero.techChips.map((chip, idx) => (
               <div
                 key={idx}
-                className="chip hover:border-[#caff00]/40 hover:text-white transition-colors"
+                className="chip hover:border-[#0ea5e9]/40 hover:text-white transition-colors"
               >
                 <TechIcon name={chip.name} size={16} /> {chip.name}
               </div>
@@ -99,7 +99,7 @@ export const Hero: React.FC<HeroProps> = ({ hero, onOpenContact }) => {
               type="button"
               onClick={onOpenContact}
               aria-label="Available for internships and full-time roles — open contact form"
-              className="absolute bottom-3 right-3 sm:bottom-8 sm:-right-6 bg-[#caff00] text-black w-28 h-28 min-[390px]:w-32 min-[390px]:h-32 sm:w-40 sm:h-40 rounded-full flex flex-col items-center justify-center font-bold text-center text-[8px] min-[390px]:text-[9px] sm:text-[10px] p-2.5 sm:p-4 shadow-2xl z-30 transition-transform hover:scale-105 cursor-pointer group"
+              className="absolute bottom-3 right-3 sm:bottom-8 sm:-right-6 bg-[#0ea5e9] text-black w-28 h-28 min-[390px]:w-32 min-[390px]:h-32 sm:w-40 sm:h-40 rounded-full flex flex-col items-center justify-center font-bold text-center text-[8px] min-[390px]:text-[9px] sm:text-[10px] p-2.5 sm:p-4 shadow-2xl z-30 transition-transform hover:scale-105 cursor-pointer group"
             >
               <span className="absolute inset-1.5 rounded-full border border-dashed border-black/40 animate-[spin_18s_linear_infinite] pointer-events-none" />
               <span className="relative z-10 leading-tight sm:leading-snug">

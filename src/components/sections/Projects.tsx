@@ -30,7 +30,7 @@ export const Projects: React.FC<ProjectsProps> = ({ projects, onViewAll }) => {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-16 gap-5 sm:gap-6">
             <div>
               <h2 className="text-white text-4xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-3 sm:mb-4">
-                SELECTED<br /><span className="text-[#caff00]">PROJECTS</span>
+                SELECTED<br /><span className="text-[#0ea5e9]">PROJECTS</span>
               </h2>
               <p className="text-sm sm:text-base text-slate-400 max-w-sm">
                 A selection of things I've built, experimented with and shipped.
@@ -39,7 +39,7 @@ export const Projects: React.FC<ProjectsProps> = ({ projects, onViewAll }) => {
             <button
               type="button"
               onClick={onViewAll}
-              className="inline-flex items-center gap-2 text-sm sm:text-base text-white hover:text-[#caff00] font-medium transition-colors cursor-pointer py-1.5 self-start md:self-auto"
+              className="inline-flex items-center gap-2 text-sm sm:text-base text-white hover:text-[#0ea5e9] font-medium transition-colors cursor-pointer py-1.5 self-start md:self-auto"
             >
               View All Projects ({projects.length}) <ArrowRight size={16} />
             </button>

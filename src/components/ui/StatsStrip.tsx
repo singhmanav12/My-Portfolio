@@ -22,7 +22,7 @@ export const StatsStrip: React.FC<StatsStripProps> = ({
             <div className="flex items-baseline gap-2 mb-1.5 sm:mb-2">
               <span
                 className={`text-3xl md:text-4xl lg:text-5xl font-black text-white tracking-tighter break-words ${
-                  isClickable ? 'group-hover:text-[#caff00] transition-colors' : ''
+                  isClickable ? 'group-hover:text-[#0ea5e9] transition-colors' : ''
                 }`}
               >
                 {stat.value}
@@ -30,7 +30,7 @@ export const StatsStrip: React.FC<StatsStripProps> = ({
               {isClickable && (
                 <ArrowUpRight
                   size={18}
-                  className="text-slate-500 group-hover:text-[#caff00] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"
+                  className="text-slate-500 group-hover:text-[#0ea5e9] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"
                 />
               )}
             </div>

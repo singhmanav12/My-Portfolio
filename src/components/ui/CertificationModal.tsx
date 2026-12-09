@@ -60,7 +60,7 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
               size={22}
             />
           </span>
-          <span className="px-3 py-1 rounded-full bg-[#caff00]/10 border border-[#caff00]/30 text-xs font-mono text-[#caff00]">
+          <span className="px-3 py-1 rounded-full bg-[#0ea5e9]/10 border border-[#0ea5e9]/30 text-xs font-mono text-[#0ea5e9]">
             {certification.category}
           </span>
           <span className="inline-flex items-center gap-1.5 text-xs font-mono text-slate-400 bg-black/50 px-3 py-1 rounded-full border border-white/10">
@@ -101,7 +101,7 @@ export const CertificationModal: React.FC<CertificationModalProps> = ({
         {certification.credentialId && (
           <div className="p-4 rounded-xl bg-slate-950/80 border border-white/10 flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
-              <Hash size={14} className="text-[#caff00]" /> Credential ID
+              <Hash size={14} className="text-[#0ea5e9]" /> Credential ID
             </span>
             <span className="text-xs font-mono text-white break-all">{certification.credentialId}</span>
           </div>

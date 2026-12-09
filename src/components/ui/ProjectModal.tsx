@@ -78,7 +78,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                     key={idx}
                     className="p-4 rounded-xl bg-slate-950/70 border border-white/5 space-y-1"
                   >
-                    <h4 className="text-sm font-bold text-[#caff00]">{feature.title}</h4>
+                    <h4 className="text-sm font-bold text-[#0ea5e9]">{feature.title}</h4>
                     <p className="text-sm text-slate-300 leading-relaxed">{feature.description}</p>
                   </div>
                 ))}

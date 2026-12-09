@@ -105,5 +105,5 @@ export const IssuerLogo: React.FC<IssuerLogoProps> = ({
     return <SiPostgresql size={size} className="text-[#336791]" />;
   }
 
-  return <ShieldCheck size={size - 2} className="text-[#caff00]" />;
+  return <ShieldCheck size={size - 2} className="text-[#0ea5e9]" />;
 };

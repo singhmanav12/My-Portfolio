@@ -44,7 +44,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
                 rel="noopener noreferrer"
                 aria-label={`${project.name} Live Demo`}
                 title="Live Demo"
-                className="p-2 text-slate-400 hover:text-[#caff00] transition-colors"
+                className="p-2 text-slate-400 hover:text-[#0ea5e9] transition-colors"
               >
                 <ExternalLink size={20} />
               </a>
@@ -78,7 +78,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
           <button
             type="button"
             onClick={() => onSelect(project)}
-            className="inline-flex items-center gap-2 text-[#caff00] text-sm font-bold hover:gap-3 transition-all cursor-pointer py-1.5"
+            className="inline-flex items-center gap-2 text-[#0ea5e9] text-sm font-bold hover:gap-3 transition-all cursor-pointer py-1.5"
           >
             View Project <ArrowRight size={16} />
           </button>
@@ -90,7 +90,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-slate-300 hover:text-[#caff00] transition-colors py-1.5"
+                  className="inline-flex items-center gap-1.5 text-slate-300 hover:text-[#0ea5e9] transition-colors py-1.5"
                 >
                   Live Demo <ExternalLink size={13} />
                 </a>

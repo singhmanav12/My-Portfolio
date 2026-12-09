@@ -26,7 +26,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-[#caff00] transition-colors cursor-pointer group py-1.5"
+          className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-[#0ea5e9] transition-colors cursor-pointer group py-1.5"
         >
           <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
           Back to Portfolio
@@ -36,11 +36,11 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
       {/* Header */}
       <div className="mb-10 sm:mb-14 flex flex-col md:flex-row md:items-center justify-between gap-8 sm:gap-10">
         <div className="space-y-4 sm:space-y-5">
-          <p className="text-xs font-mono uppercase tracking-[0.25em] text-[#caff00]">
+          <p className="text-xs font-mono uppercase tracking-[0.25em] text-[#0ea5e9]">
             About Me
           </p>
           <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter leading-none">
-            MORE <span className="text-[#caff00]">ABOUT ME</span>
+            MORE <span className="text-[#0ea5e9]">ABOUT ME</span>
           </h1>
           <p className="text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
             {detail.headline}
@@ -68,7 +68,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
       {/* Story + Quote */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 mb-10 sm:mb-14">
         <div className="lg:col-span-2 glass-card p-6 sm:p-8 space-y-4 sm:space-y-5">
-          <h2 className="text-xs font-mono uppercase tracking-widest text-[#caff00]">
+          <h2 className="text-xs font-mono uppercase tracking-widest text-[#0ea5e9]">
             Background &amp; Journey
           </h2>
           {detail.story.map((paragraph, idx) => (
@@ -78,9 +78,9 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
           ))}
         </div>
 
-        <div className="glass-card p-6 sm:p-8 border-l-4 border-l-[#caff00] flex flex-col justify-between gap-6">
+        <div className="glass-card p-6 sm:p-8 border-l-4 border-l-[#0ea5e9] flex flex-col justify-between gap-6">
           <div>
-            <span className="text-[#caff00] text-4xl sm:text-5xl font-serif leading-none block mb-2">"</span>
+            <span className="text-[#0ea5e9] text-4xl sm:text-5xl font-serif leading-none block mb-2">"</span>
             <p className="text-xl sm:text-2xl text-white font-serif italic leading-snug">
               {about.quote}
             </p>
@@ -106,7 +106,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
       {/* Focus Areas */}
       <div className="mb-10 sm:mb-14">
         <div className="flex items-center gap-2 mb-5 sm:mb-6">
-          <Compass size={16} className="text-[#caff00]" />
+          <Compass size={16} className="text-[#0ea5e9]" />
           <h2 className="text-xs font-mono uppercase tracking-widest text-slate-400">
             What I Focus On
           </h2>
@@ -114,7 +114,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
           {detail.focusAreas.map((area, idx) => (
             <div key={idx} className="glass-card p-5 sm:p-7 space-y-3 hover:border-white/20 transition-colors">
-              <span className="text-xs font-mono text-[#caff00]">0{idx + 1}</span>
+              <span className="text-xs font-mono text-[#0ea5e9]">0{idx + 1}</span>
               <h3 className="text-lg sm:text-xl font-bold text-white">{area.title}</h3>
               <p className="text-sm text-slate-400 leading-relaxed">{area.description}</p>
             </div>
@@ -125,7 +125,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
       {/* Education & Beyond Code */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-10 sm:mb-14">
         <div className="glass-card p-6 sm:p-8 space-y-4">
-          <div className="flex items-center gap-2 text-[#caff00]">
+          <div className="flex items-center gap-2 text-[#0ea5e9]">
             <GraduationCap size={18} />
             <h2 className="text-xs font-mono uppercase tracking-widest">Education</h2>
           </div>
@@ -140,7 +140,7 @@ export const AboutDetail: React.FC<AboutDetailProps> = ({
         </div>
 
         <div className="glass-card p-6 sm:p-8 space-y-4">
-          <div className="flex items-center gap-2 text-[#caff00]">
+          <div className="flex items-center gap-2 text-[#0ea5e9]">
             <Sparkles size={18} />
             <h2 className="text-xs font-mono uppercase tracking-widest">Beyond Code</h2>
           </div>
