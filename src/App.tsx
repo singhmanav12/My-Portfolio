@@ -14,7 +14,7 @@ import { Experience } from './components/sections/Experience';
 import { Achievements } from './components/sections/Achievements';
 import { Certifications } from './components/sections/Certifications';
 import { AllCertifications } from './components/sections/AllCertifications';
-import { Learning } from './components/sections/Learning';
+import { ContactForm } from './components/ui/ContactForm';
 import { Contact } from './components/sections/Contact';
 
 type AppView = 'portfolio' | 'all-projects' | 'about-me' | 'all-certifications';
@@ -165,10 +165,29 @@ export const App: React.FC = () => {
               }
             />
 
-            {/* Bottom Learning & Contact Row */}
+            {/* Bottom Direct Message & Contact Row */}
             <section className="py-14 sm:py-20 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-                <Learning learning={portfolioData.learning} />
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+                <div className="glass-card bg-[#111111]/90 border border-white/15 p-5 sm:p-8 shadow-2xl">
+                  <div className="mb-5 sm:mb-6">
+                    <p className="text-xs font-mono uppercase tracking-widest text-[#0ea5e9] mb-2">
+                      Direct Message
+                    </p>
+                    <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">
+                      Let's Talk
+                    </h2>
+                    <p className="text-sm text-slate-400 mt-2">
+                      Have an idea, project, or opportunity? Drop a message below.
+                    </p>
+                  </div>
+
+                  <ContactForm
+                    fallbackEmail={portfolioData.contact.email}
+                    formspreeEndpoint={portfolioData.contact.formspreeEndpoint}
+                    idPrefix="contact-inline"
+                  />
+                </div>
+
                 <Contact
                   contact={portfolioData.contact}
                   onOpenContact={() => setIsContactOpen(true)}
